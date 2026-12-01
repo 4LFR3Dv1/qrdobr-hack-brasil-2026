@@ -1,0 +1,1 @@
+"""QRdoBR modular monolith."""
